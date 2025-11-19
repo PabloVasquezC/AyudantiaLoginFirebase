@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "175661017799",
+    "project_id": "ayudantiav2",
+    "storage_bucket": "ayudantiav2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175661017799:android:777b73341bfe90ed8c6ce2",
+        "android_client_info": {
+          "package_name": "com.example.ayudantiav2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "175661017799-ni2sgcdnqfpjc8u8g43hftmffddlrhm4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ayudantiav2",
+            "certificate_hash": "b0bb974eec5dfcf6e72c475ca360690e82838554"
+          }
+        },
+        {
+          "client_id": "175661017799-c52lsmb8a5pcaaa5oegve5sqpn1aleba.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsbM3GKmWWj4SsnmJJv31k96vvWc3cRW0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "175661017799-c52lsmb8a5pcaaa5oegve5sqpn1aleba.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
